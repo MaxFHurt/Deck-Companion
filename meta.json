@@ -1,0 +1,148 @@
+{
+ "at": "2026-12-12T02:32:32.906Z",
+ "notes": [],
+ "cards": 32651,
+ "prices": 32632,
+ "pricesAt": "2026-12-12T02:32:32.906Z",
+ "cardsAt": "2026-12-12T02:32:32.906Z",
+ "truth": {
+  "removal": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "creature-removal": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "spot-removal": 5245,
+  "fight": 0,
+  "bite": 161,
+  "ramp": 2229,
+  "mana-rock": 363,
+  "mana-dork": 436,
+  "draw": 4197,
+  "card-advantage": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "boardwipe": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "sweeper": 921,
+  "board-wipe": 921,
+  "counterspell": 528,
+  "tutor": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "fog": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "protection": 1201,
+  "gives-hexproof": 163,
+  "gives-indestructible": 270,
+  "gives-protection": 118,
+  "recursion": 2189,
+  "burn": 2950,
+  "edict": 418
+ },
+ "alt": 630,
+ "altQuery": "has:flavorname",
+ "edhrec": {
+  "Captain America, Team Leader": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Doctor Doom, King of Latveria": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Ghalta, Primal Hunger": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Heroes in a Half Shell": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "T'Challa, the Black Panther": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Lathril, Blade of the Elves": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Emmara, Soul of the Accord": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Isperia, Supreme Judge": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Gisa and Geralf": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Kardur, Doomscourge": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Atarka, World Render": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Wilhelt, the Rotcleaver": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Neyali, Suns' Vanguard": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Hakbal of the Surging Soul": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Pantlaza, Sun-Favored": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Bello, Bard of the Brambles": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Atraxa, Praetors' Voice": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Urza, Chief Artificer": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Anikthea, Hand of Erebos": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Edgar Markov": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "The Ur-Dragon": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Leonardo, the Balance": [
+   "main",
+   ".budget",
+   ".expensive"
+  ]
+ },
+ "combos": 12094
+}
