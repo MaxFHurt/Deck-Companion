@@ -3,7 +3,7 @@
 // so every field the app reads must be kept here (defense, reprint and flavor names added 7 Nov 2026).
 // Run by .github/workflows/card-data.yml; output goes to ./out and is published on the card-data branch.
 // MODE=prices (the daily 4 a.m. Eastern run) refreshes only the cards and prices.json.gz; the full run (Mondays) does everything.
-import fs from 'node:fs'; import zlib from 'node:zlib';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import zlib from 'node:zlib';
 const H = {'User-Agent':'DeckCompanion-tests/1.0', 'Accept':'application/json'}, sleep = ms => new Promise(r => setTimeout(r, ms));
 async function get(url, tries = 6){ let last = ''; for (let i = 0; i < tries; i++){ try { const r = await fetch(url, {headers:H}); if (r.status === 404) return null; if (r.ok) return await r.json(); last = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160); } catch (e) { last = String(e && e.message || e); } await sleep(2500 * (i + 1)); } throw new Error('gave up: ' + url.slice(0, 90) + ' :: ' + last); }
 const keep = o => { const x = {}; for (const k of ['object','layout','games','name','mana_cost','cmc','type_line','oracle_text','color_identity','edhrec_rank','set','set_name','id','oracle_id','rarity','collector_number','game_changer','power','toughness','loyalty','released_at','defense','reprint','flavor_name']) if (o[k] !== undefined) x[k] = o[k];
@@ -53,6 +53,13 @@ for (const n of names){ const s = slug(n); meta.edhrec[n] = [];
   for (const [suffix, path] of [['', s], ['.budget', s + '/budget'], ['.expensive', s + '/expensive']]){
     try { const j = await get('https://json.edhrec.com/pages/commanders/' + path + '.json', 3); if (j){ fs.writeFileSync('out/edhrec/' + s + suffix + '.json', JSON.stringify(j)); meta.edhrec[n].push(suffix || 'main'); } } catch (e) { meta.notes.push('edhrec ' + path + ': ' + e.message); }
     await sleep(400); } }
-// Combos the app reads for finishing routes (Commander Spellbook); see tools/build-combos.mjs.
-try { const {buildCombos} = await import('./build-combos.mjs'); const c = await buildCombos(); fs.writeFileSync('out/combos.json.gz', zlib.gzipSync(JSON.stringify(c))); meta.combos = c.combos.length; } catch (e) { meta.notes.push('combos: ' + e.message); }
+// Combos the app reads for finishing routes (Commander Spellbook, tools/build-combos.mjs) and how each one is played
+// (tools/build-combo-steps.mjs, combo-steps/<0-63>.json), both from one download so they match. A part that fails keeps its old files.
+{ const src = path.join(os.tmpdir(), 'spellbook-variants');
+  try { const {buildCombos, saveSource} = await import('./build-combos.mjs'); await saveSource(src); const c = await buildCombos(src);
+    fs.writeFileSync('out/combos.json.gz', zlib.gzipSync(JSON.stringify(c))); meta.combos = c.combos.length;
+    try { const {buildComboSteps, writeComboSteps} = await import('./build-combo-steps.mjs'), r = await buildComboSteps(src, c); writeComboSteps(r, 'out/combo-steps'); meta.comboSteps = r.n; meta.comboStepsAt = meta.at;
+    } catch (e) { meta.notes.push('combo steps: ' + e.message); meta.comboSteps = prev.comboSteps; meta.comboStepsAt = prev.comboStepsAt; }
+  } catch (e) { meta.notes.push('combos: ' + e.message); meta.combos = prev.combos; meta.comboSteps = prev.comboSteps; meta.comboStepsAt = prev.comboStepsAt; }
+  fs.rmSync(src, {force:true}); }
 fs.writeFileSync('out/meta.json', JSON.stringify(meta, null, 1)); console.log(JSON.stringify(meta, null, 1));
