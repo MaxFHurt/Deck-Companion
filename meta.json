@@ -1,0 +1,150 @@
+{
+ "at": "2027-01-01T17:29:50.630Z",
+ "notes": [],
+ "cards": 32653,
+ "cardsAt": "2027-01-01T17:29:50.630Z",
+ "prices": 32646,
+ "pricesAt": "2027-01-01T17:29:50.630Z",
+ "truth": {
+  "removal": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "creature-removal": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "spot-removal": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "fight": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "bite": 161,
+  "ramp": 2231,
+  "mana-rock": 363,
+  "mana-dork": 435,
+  "draw": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "card-advantage": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "boardwipe": 921,
+  "sweeper": 921,
+  "board-wipe": 921,
+  "counterspell": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "tutor": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "fog": 94,
+  "protection": 1202,
+  "gives-hexproof": 163,
+  "gives-indestructible": 270,
+  "gives-protection": 118,
+  "recursion": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "burn": "fail: imited, try again after 60 seconds. DO NOT IGNORE THIS WARNI",
+  "edict": 418
+ },
+ "alt": 635,
+ "altQuery": "has:flavorname",
+ "edhrec": {
+  "Captain America, Team Leader": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Doctor Doom, King of Latveria": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Ghalta, Primal Hunger": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Heroes in a Half Shell": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "T'Challa, the Black Panther": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Lathril, Blade of the Elves": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Emmara, Soul of the Accord": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Isperia, Supreme Judge": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Gisa and Geralf": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Kardur, Doomscourge": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Atarka, World Render": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Wilhelt, the Rotcleaver": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Neyali, Suns' Vanguard": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Hakbal of the Surging Soul": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Pantlaza, Sun-Favored": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Bello, Bard of the Brambles": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Atraxa, Praetors' Voice": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Urza, Chief Artificer": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Anikthea, Hand of Erebos": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Edgar Markov": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "The Ur-Dragon": [
+   "main",
+   ".budget",
+   ".expensive"
+  ],
+  "Leonardo, the Balance": [
+   "main",
+   ".budget",
+   ".expensive"
+  ]
+ },
+ "combos": 12281,
+ "comboSteps": 12281,
+ "comboStepsAt": "2026-12-28T20:04:42.746Z"
+}
